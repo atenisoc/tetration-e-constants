@@ -7,7 +7,8 @@
   normalization at every level: F(-1) = 0, F(0) = 1
 
 Results (this script):
-  e_2 = 2.3468900308   (two independent methods agree to ~11 digits)
+  e_2 = 2.3468900308   (Method B stable to ~11 digits under refinement;
+                        independent Method A agrees to ~8 digits, converging slowly)
   e_3 ~ 2.2251, e_4 ~ 2.165   (single method, NOT independently verified)
 Conjecture: e = e_1 > e_2 > e_3 > ... -> 2
 

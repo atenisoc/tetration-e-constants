@@ -11,8 +11,10 @@ Apply the same normalization one level up (and further):
 | 4 | next level | e_4 ≈ 2.165 (rough) |
 
 - e_2 is computed with two independent methods (Walker's intuitive-slog matrix
-  method and a Kouznetsov-type Cauchy integral solver) which agree; for base e
-  both give sexp_e'(0) = 1.0917673513, matching known values.
+  method and a Kouznetsov-type Cauchy integral solver). Method B is stable to
+  ~11 digits when the discretization is refined; Method A converges slowly in the
+  truncation size (n = 120 agrees to ~8 digits, n = 200 to ~9). For base e,
+  sexp_e'(0) = 1.0917673513, matching known values.
 - e_3, e_4 use a slog-type construction stacked on the previous level;
   NOT independently verified, only 2–3 digits reliable.
 - With the linear approximation sexp(x) = 1 + x on (-1, 0], every level gives exactly e.
